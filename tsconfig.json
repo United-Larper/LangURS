@@ -1,0 +1,3 @@
+{
+  "extends": "@LangURS/config/tsconfig.base.json"
+}

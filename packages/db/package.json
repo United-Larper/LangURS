@@ -1,0 +1,25 @@
+{
+  "name": "@LangURS/db",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./*": "./src/*.ts"
+  },
+  "scripts": {
+    "check-types": "tsc --noEmit",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate:deploy": "drizzle-kit migrate"
+  },
+  "dependencies": {
+    "@libsql/client": "0.18.0",
+    "drizzle-orm": "1.0.0-rc.6",
+    "libsql": "0.5.29",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@LangURS/config": "workspace:*",
+    "drizzle-kit": "1.0.0-rc.6",
+    "typescript": "catalog:",
+    "varlock": "catalog:"
+  }
+}
