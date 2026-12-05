@@ -2,6 +2,7 @@ import * as Cloudflare from "@alchemy.run/cloudflare";
 import * as Alchemy from "alchemy";
 import * as Config from "effect/Config";
 import * as Effect from "effect/Effect";
+import * as Redacted from "effect/Redacted";
 import "varlock/auto-load";
 
 export const db = Cloudflare.D1.Database("database", {
@@ -15,7 +16,12 @@ export const server = Cloudflare.Worker("server", {
   },
   env: {
     DB: db,
+    AI: Cloudflare.Workers.AI(),
     CORS_ORIGIN: Config.String("CORS_ORIGIN"),
+    AI_PROVIDER: Config.String("AI_PROVIDER").pipe(Config.withDefault("")),
+    AI_MODEL: Config.String("AI_MODEL").pipe(Config.withDefault("")),
+    OPENAI_API_KEY: Config.Redacted("OPENAI_API_KEY").pipe(Config.withDefault(Redacted.make(""))),
+    GEMINI_API_KEY: Config.Redacted("GEMINI_API_KEY").pipe(Config.withDefault(Redacted.make(""))),
   },
   dev: {
     port: 3000,

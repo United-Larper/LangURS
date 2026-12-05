@@ -1,0 +1,22 @@
+export const samples = [
+  {
+    id: "biology",
+    title: "Biology: Photosynthesis",
+    text: "Photosynthesis is a complex biochemical process through which plants, algae, and certain bacteria convert light energy into chemical energy. In plants, this process occurs primarily within chloroplasts, specialized organelles containing the pigment chlorophyll. During the light-dependent reactions, chlorophyll absorbs solar radiation, and the energy captured is used to split water molecules, releasing oxygen as a byproduct. The resulting energy carriers then support the Calvin cycle, a series of reactions that incorporates carbon dioxide into organic molecules. These molecules can ultimately contribute to the production of glucose, which provides an energy source and building material for the plant. The rate of photosynthesis depends on several environmental factors, including light intensity, temperature, and the availability of carbon dioxide and water. Although the overall chemical equation provides a useful summary, it conceals the many intermediate steps and enzymes involved in transforming inorganic materials into energy-rich compounds.",
+  },
+  {
+    id: "history",
+    title: "World History: Printing",
+    text: "The development of movable-type printing in fifteenth-century Europe transformed the production and circulation of written materials, although its consequences emerged gradually and differed across regions. Johannes Gutenberg combined movable metal letters with a mechanical press and oil-based ink, enabling printers to reproduce pages more consistently than manuscript copyists could. As printing workshops expanded, the cost of producing individual copies generally declined, making books accessible to a wider, though still limited, readership. The increased availability of texts facilitated the exchange of religious, scientific, and political ideas across linguistic and geographic boundaries. However, the technology did not automatically produce universal literacy or unrestricted debate: governments and religious authorities frequently attempted to regulate publications. Earlier printing traditions in East Asia also demonstrate that movable type and print culture had histories beyond Europe. The significance of the European press therefore lies partly in its interaction with existing commercial networks, institutions, and intellectual movements.",
+  },
+  {
+    id: "algebra",
+    title: "Algebra: Equations",
+    text: "An algebraic equation expresses an equality between two mathematical expressions, and solving it involves identifying values of the variable that make the equality true. The addition and multiplication properties of equality allow the same operation to be applied to both sides without changing the set of solutions, provided that the operation is reversible. For example, the equation 3x + 5 = 20 can be simplified by subtracting 5 from both sides and then dividing both sides by 3, yielding x = 5. Substitution into the original equation confirms that 3(5) + 5 equals 20. More complicated equations may require distributing coefficients, combining like terms, or considering restrictions on denominators before an answer can be accepted. Some manipulations, such as squaring both sides, can introduce extraneous solutions, so checking each proposed solution against the original equation is an essential part of a reliable solution process.",
+  },
+  {
+    id: "physics",
+    title: "Physics: Motion",
+    text: "The description of motion requires a frame of reference because an object's position and velocity are measured relative to an observer or coordinate system. Average velocity is calculated by dividing displacement, a vector representing the change in position, by the elapsed time. This differs from average speed, which uses the total distance travelled and therefore does not include direction. A cyclist who travels east for five kilometres and then returns west to the starting point has a displacement of zero, even though the total distance travelled is ten kilometres. Acceleration describes the rate at which velocity changes and can result from a change in speed, direction, or both. Consequently, an object moving at constant speed around a circular path is accelerating because the direction of its velocity continually changes. These distinctions are fundamental to interpreting motion graphs and applying Newton's laws to physical systems.",
+  },
+];

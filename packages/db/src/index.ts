@@ -8,3 +8,4 @@ export function createDb(env: DatabaseConfig) {
 }
 
 export type Database = ReturnType<typeof createDb>;
+export { and, desc, eq } from "drizzle-orm";
