@@ -1,0 +1,395 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-05T00:00:00Z",
+  "title": "Design System: LangURS",
+  "extensions": {
+    "colorMeta": {
+      "stock": {
+        "role": "neutral",
+        "displayName": "Paper Stock",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#262626",
+          "#3d3d3d",
+          "#5c5c5c",
+          "#7f7f7f",
+          "#a3a3a3",
+          "#c7c7c7",
+          "#e6e6e6",
+          "#ffffff"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Press Ink",
+        "canonical": "#161616",
+        "tonalRamp": [
+          "#161616",
+          "#2b2b2b",
+          "#454545",
+          "#626262",
+          "#828282",
+          "#a6a6a6",
+          "#cacaca",
+          "#ededed"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Soft Ink",
+        "canonical": "#4a4844",
+        "tonalRamp": [
+          "#1d1c1a",
+          "#33312e",
+          "#4a4844",
+          "#65635e",
+          "#83807a",
+          "#a3a09a",
+          "#c6c3bd",
+          "#e8e6e2"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#d9d7d2",
+        "tonalRamp": [
+          "#2a2926",
+          "#43413d",
+          "#5f5d58",
+          "#7e7c76",
+          "#9f9c96",
+          "#bebcb6",
+          "#d9d7d2",
+          "#f1f0ed"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted Stock",
+        "canonical": "#f1f1ef",
+        "tonalRamp": [
+          "#262624",
+          "#3f3f3c",
+          "#5d5d59",
+          "#7f7f7a",
+          "#a2a29d",
+          "#c5c5c0",
+          "#e2e2df",
+          "#f1f1ef"
+        ]
+      },
+      "highlight": {
+        "role": "secondary",
+        "displayName": "Current-State Amber",
+        "canonical": "#f2b544",
+        "tonalRamp": [
+          "#3a2706",
+          "#5c3f0c",
+          "#835c14",
+          "#ab7a1e",
+          "#d3992c",
+          "#f2b544",
+          "#f8d38f",
+          "#fdf0d6"
+        ]
+      },
+      "band-dyslexia": {
+        "role": "primary",
+        "displayName": "Deep Library Teal",
+        "canonical": "#17625d",
+        "tonalRamp": [
+          "#062320",
+          "#0c3834",
+          "#114c48",
+          "#17625d",
+          "#2d8a83",
+          "#5fb0a9",
+          "#a3d4cf",
+          "#e1f2f0"
+        ]
+      },
+      "band-adhd": {
+        "role": "primary",
+        "displayName": "Paperback Tangerine",
+        "canonical": "#e0581f",
+        "tonalRamp": [
+          "#3a1406",
+          "#5e220c",
+          "#8a3313",
+          "#b8441a",
+          "#e0581f",
+          "#ef8a5c",
+          "#f7bc9f",
+          "#fdeae1"
+        ]
+      },
+      "band-esl": {
+        "role": "primary",
+        "displayName": "Atlas Cobalt",
+        "canonical": "#2b4ba8",
+        "tonalRamp": [
+          "#0b1530",
+          "#14244f",
+          "#1f3a85",
+          "#2b4ba8",
+          "#4e6dc6",
+          "#8099db",
+          "#b7c6ec",
+          "#e7ecf9"
+        ]
+      },
+      "band-custom": {
+        "role": "primary",
+        "displayName": "Graphite",
+        "canonical": "#45474a",
+        "tonalRamp": [
+          "#151617",
+          "#232425",
+          "#2f3133",
+          "#45474a",
+          "#66686c",
+          "#8d8f93",
+          "#babcbf",
+          "#e7e8e9"
+        ]
+      },
+      "destructive": { "role": "neutral", "displayName": "Error Red", "canonical": "#b42318" },
+      "dark-stock": { "role": "neutral", "displayName": "Night Stock", "canonical": "#131313" },
+      "dark-ink": { "role": "neutral", "displayName": "Night Ink", "canonical": "#edebe6" },
+      "tint-paper": {
+        "role": "neutral",
+        "displayName": "Warm Paper (reader tint)",
+        "canonical": "#faf5e8"
+      },
+      "tint-mint": {
+        "role": "neutral",
+        "displayName": "Soft Mint (reader tint)",
+        "canonical": "#eef6f1"
+      },
+      "tint-night": {
+        "role": "neutral",
+        "displayName": "Night Slate (reader tint)",
+        "canonical": "#141923"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Index cover headline only; Cabin variable with wdth axis."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section heads on Index, Studio, back cover."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Verification questions, key-idea panels, panel headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Lead and reading prose in Atkinson Hyperlegible, max 54-65ch."
+      },
+      "body-min": {
+        "displayName": "Body floor",
+        "purpose": "Smallest running text and control text: 16px."
+      },
+      "reader-lexend": {
+        "displayName": "Reader Lexend",
+        "purpose": "Learner-selectable reading face; dyslexia preset spacing."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Tracked uppercase Cabin field labels, nav, chips."
+      },
+      "label-running-head": {
+        "displayName": "Running head",
+        "purpose": "Paperback running head over a 1px ink rule."
+      },
+      "wordmark": { "displayName": "Wordmark", "purpose": "LANGURS wordmark beside the cartouche." }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "cover-rise",
+        "value": "700ms cubic-bezier(0.16, 1, 0.3, 1); from opacity 0.35, translateY(14px)",
+        "purpose": "The single hero entrance on the Index cover; second group delayed 140ms. Motion-permitted only."
+      },
+      {
+        "name": "press",
+        "value": "translateY(-1px) on hover, translateY(1px) on active",
+        "purpose": "Primary call-to-action press feel. Motion-permitted only."
+      },
+      {
+        "name": "band-recolour",
+        "value": "transition-colors 500ms",
+        "purpose": "Bands and band-filled panels recolour when the preset changes."
+      },
+      {
+        "name": "control-state",
+        "value": "150ms ease-out on background, color, border, transform",
+        "purpose": "Button state transitions."
+      },
+      {
+        "name": "untangle",
+        "value": "WebGPU loop 11.7s, stops after 3 loops; still frame under prefers-reduced-motion",
+        "purpose": "The one illustration; always pausable via a 44px square toggle."
+      }
+    ],
+    "breakpoints": [
+      { "name": "xs", "value": "360px" },
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" }
+    ],
+    "focus": [
+      {
+        "name": "outline",
+        "value": "outline: 2px solid var(--ring); outline-offset: 2px",
+        "purpose": "Global focus-visible; band-ink on bands."
+      },
+      {
+        "name": "segment-inset",
+        "value": "outline: 3px solid currentColor; outline-offset: -6px",
+        "purpose": "Radio segments, via has-focus-visible on the label."
+      }
+    ],
+    "pinstripe": {
+      "value": "2px line, band-ink at 35% opacity, inset 8px from the band's outer edge",
+      "purpose": "Index header, Index cover bottom band, Reader cover."
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Ink-filled square action; hovers to the preset band.",
+      "html": "<button class=\"ds-btn-primary\">Rewrite this page <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; gap: 8px; height: 48px; padding: 0 24px; background: var(--ink, #161616); color: var(--stock, #fff); border: 1px solid transparent; border-radius: 0; font-family: 'Atkinson Hyperlegible', system-ui, sans-serif; font-size: 16px; font-weight: 600; cursor: pointer; transition: background-color 150ms ease-out, color 150ms ease-out, transform 150ms ease-out; } .ds-btn-primary:hover { background: var(--band, #17625d); color: var(--band-ink, #fff); transform: translateY(-1px); } .ds-btn-primary:active { transform: translateY(1px); } .ds-btn-primary:focus-visible { outline: 2px solid var(--ink, #161616); outline-offset: 2px; }"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Secondary panel action with a 2px ink border.",
+      "html": "<button class=\"ds-btn-outline\">Stop and go back</button>",
+      "css": ".ds-btn-outline { height: 44px; padding: 0 16px; background: var(--stock, #fff); color: var(--ink, #161616); border: 2px solid var(--ink, #161616); border-radius: 0; font-family: 'Atkinson Hyperlegible', system-ui, sans-serif; font-size: 16px; font-weight: 600; cursor: pointer; transition: background-color 150ms ease-out; } .ds-btn-outline:hover { background: #f1f1ef; } .ds-btn-outline:focus-visible { outline: 2px solid var(--ink, #161616); outline-offset: 2px; }"
+    },
+    {
+      "name": "Preset Segments",
+      "kind": "chip",
+      "refersTo": "segment-checked",
+      "description": "Radio segments in a 2px ink grid; the checked preset fills with its own band colour.",
+      "html": "<div class=\"ds-seg\" role=\"radiogroup\"><label class=\"ds-seg-cell ds-seg-on\" style=\"background:#17625d;color:#fff\"><input type=\"radio\" name=\"p\" checked><span class=\"ds-sw\" style=\"background:#fff\"></span>Dyslexia</label><label class=\"ds-seg-cell\"><input type=\"radio\" name=\"p\"><span class=\"ds-sw\" style=\"background:#e0581f\"></span>ADHD</label><label class=\"ds-seg-cell\"><input type=\"radio\" name=\"p\"><span class=\"ds-sw\" style=\"background:#2b4ba8\"></span>ESL</label></div>",
+      "css": ".ds-seg { display: grid; grid-template-columns: repeat(3, 1fr); border: 2px solid #161616; max-width: 420px; } .ds-seg-cell { position: relative; display: flex; align-items: center; justify-content: center; gap: 8px; height: 44px; padding: 0 8px; font-family: 'Atkinson Hyperlegible', system-ui, sans-serif; font-size: 16px; font-weight: 600; color: #161616; background: #fff; cursor: pointer; transition: background-color 200ms; } .ds-seg-cell + .ds-seg-cell { border-left: 2px solid #161616; } .ds-seg-cell input { position: absolute; opacity: 0; width: 1px; height: 1px; } .ds-seg-cell:not(.ds-seg-on):hover { background: #f1f1ef; } .ds-seg-cell:has(input:focus-visible) { outline: 3px solid currentColor; outline-offset: -6px; } .ds-sw { width: 12px; height: 12px; border: 1px solid currentColor; }"
+    },
+    {
+      "name": "Field",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Square 2px ink field with a tracked caps label.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-label\">Which page?</span><select class=\"ds-input\"><option>Biology: Photosynthesis</option></select></label>",
+      "css": ".ds-field { display: flex; flex-direction: column; gap: 6px; max-width: 320px; } .ds-label { font-family: Cabin, system-ui, sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #161616; } .ds-input { height: 48px; padding: 0 12px; border: 2px solid #161616; border-radius: 0; background: #fff; color: #161616; font-family: 'Atkinson Hyperlegible', system-ui, sans-serif; font-size: 16px; font-weight: 600; } .ds-input:focus-visible { outline: 2px solid #161616; outline-offset: 2px; }"
+    },
+    {
+      "name": "Header Band",
+      "kind": "nav",
+      "refersTo": "band",
+      "description": "Top band in the preset colour: cartouche, tracked wordmark, caps nav, inner pinstripe on the cover.",
+      "html": "<header class=\"ds-band\"><span class=\"ds-cart\"></span><span class=\"ds-wordmark\">LANG<b>URS</b></span><nav class=\"ds-nav\"><a href=\"#\" aria-current=\"page\">Studio</a><a href=\"#\">Saved pages</a></nav></header>",
+      "css": ".ds-band { position: relative; display: flex; align-items: center; gap: 32px; height: 96px; padding: 0 32px; background: var(--band, #17625d); color: var(--band-ink, #fff); } .ds-band::after { content: ''; position: absolute; left: 0; right: 0; bottom: 8px; height: 2px; background: currentColor; opacity: 0.35; } .ds-cart { width: 64px; height: 44px; border-radius: 50%; border: 2px solid #161616; background: #fff; } .ds-wordmark { font-family: Cabin, system-ui, sans-serif; font-size: 20px; font-weight: 600; letter-spacing: 0.16em; } .ds-nav { display: flex; gap: 8px; } .ds-nav a { display: flex; align-items: center; height: 44px; padding: 0 12px; color: inherit; text-decoration: none; font-family: Cabin, system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; text-decoration-thickness: 2px; text-underline-offset: 0.45em; } .ds-nav a:hover, .ds-nav a[aria-current='page'] { text-decoration-line: underline; } .ds-nav a:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }"
+    },
+    {
+      "name": "Running Head",
+      "kind": "custom",
+      "refersTo": "label-running-head",
+      "description": "Paperback running head: tracked caps over a 1px ink rule, label left, detail right.",
+      "html": "<div class=\"ds-rh\"><span>Original page</span><span>Grade 17.5</span></div>",
+      "css": ".ds-rh { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-bottom: 8px; border-bottom: 1px solid #161616; font-family: Cabin, system-ui, sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #161616; font-variant-numeric: tabular-nums; max-width: 420px; }"
+    },
+    {
+      "name": "Processing Step",
+      "kind": "custom",
+      "description": "Stepper rows: current step in amber, done in ink, upcoming rule-bordered.",
+      "html": "<ol class=\"ds-steps\"><li><span class=\"ds-n ds-done\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M20 6 9 17l-5-5\"/></svg></span>Reading your page</li><li aria-current=\"step\" class=\"ds-cur\"><span class=\"ds-n ds-now\">2</span>Splitting it into short sections</li><li class=\"ds-up\"><span class=\"ds-n\">3</span>Rewriting for how you read</li></ol>",
+      "css": ".ds-steps { list-style: none; margin: 0; padding: 0; max-width: 420px; font-family: 'Atkinson Hyperlegible', system-ui, sans-serif; font-size: 16px; color: #161616; } .ds-steps li { display: flex; align-items: center; gap: 12px; min-height: 48px; border-bottom: 1px solid #d9d7d2; } .ds-cur { font-weight: 600; } .ds-up { color: #4a4844; } .ds-n { display: flex; align-items: center; justify-content: center; width: 28px; height: 28px; border: 2px solid #d9d7d2; font-family: Cabin, system-ui, sans-serif; font-size: 14px; font-weight: 700; } .ds-done { border-color: #161616; background: #161616; color: #fff; } .ds-now { border-color: #161616; background: #f2b544; color: #161616; }"
+    },
+    {
+      "name": "Kept Chip",
+      "kind": "chip",
+      "refersTo": "status-chip",
+      "description": "Band-filled status chip on meaning-check rows.",
+      "html": "<span class=\"ds-chip\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M20 6 9 17l-5-5\"/></svg>Kept</span>",
+      "css": ".ds-chip { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; background: var(--band, #17625d); color: var(--band-ink, #fff); font-family: Cabin, system-ui, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; border-radius: 0; }"
+    },
+    {
+      "name": "Cartouche",
+      "kind": "custom",
+      "refersTo": "cartouche",
+      "description": "The imprint oval holding the langur mark; the only curved shape in the system.",
+      "html": "<span class=\"ds-cartouche\"><svg viewBox=\"0 0 24 24\" width=\"36\" height=\"36\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"8\" fill=\"#161616\"/><circle cx=\"12\" cy=\"13\" r=\"5\" fill=\"#d9d7d2\"/></svg></span>",
+      "css": ".ds-cartouche { display: inline-flex; align-items: center; justify-content: center; width: 96px; height: 64px; border-radius: 50%; border: 2px solid #161616; background: #fff; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Learner's Own Paperback",
+    "overview": "Every rewritten page is a self-education paperback whose cover colour is the reader's chosen preset. The world is flat, saturated ink bands on white stock with near-black ink: teal for dyslexia, tangerine for ADHD, cobalt for ESL, graphite for custom. The preset is set once on `html[data-preset]` and the band colour follows it everywhere: header, cover bands, key-idea panels, status chips, the checked preset segment and the untangle illustration's accent.\n\nStructure comes from printing, not from software chrome. Square corners, 2px ink rules that divide panels like the gutter of an open book, running heads in tracked Cabin caps over a hairline, and an oval cartouche holding the langur mark as the imprint. Depth is never simulated; a page is either stock, muted stock, or band. Density is generous because the readers are dyslexic, ADHD and ESL learners: body text never drops below 16px, every control is at least 44px, and reading surfaces cap at 65ch.\n\nOne accent ink, the highlight amber, marks the current state and nothing else.",
+    "keyCharacteristics": [
+      "Preset colour as cover colour, propagated by `html[data-preset]`.",
+      "White stock, near-black ink, 2px ink rules as the only structure.",
+      "Square corners everywhere except the oval cartouche.",
+      "Tracked uppercase Cabin for labels and running heads; semibold Cabin display; Atkinson Hyperlegible for reading.",
+      "Highlight amber for the current state only.",
+      "No shadows, gradients, glass or rounded cards."
+    ],
+    "rules": [
+      {
+        "name": "The Cover Colour Rule",
+        "body": "The band colour is the preset, never a decorative choice. Read it from `--band` / `--band-ink` (or `PRESET_BANDS` in `lib/preset-colors.ts` for canvas/inline use); never hard-code a fourth accent.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Amber Rule",
+        "body": "Highlight amber means \"this, now\". Spoken word, current step, active toggle. If nothing is current, no amber is on screen.",
+        "section": "colors"
+      },
+      {
+        "name": "The Band Pair Rule",
+        "body": "A band is always set with its own band-ink. Controls on a band are outlined in band-ink at 45% and invert to band-ink fill on hover.",
+        "section": "colors"
+      },
+      {
+        "name": "The Sixteen Floor Rule",
+        "body": "Running prose and controls are at least 16px; the reader size slider bottoms out at 16px.",
+        "section": "typography"
+      },
+      {
+        "name": "The Imprint Caps Rule",
+        "body": "Uppercase only ever appears in Cabin, tracked 0.12em to 0.16em, for labels that name a field, a column or a page. Never on body copy or on headlines.",
+        "section": "typography"
+      },
+      {
+        "name": "The Printed Flat Rule",
+        "body": "If it needs to look raised, it needs a rule or a surface swap instead.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do set the preset on `html[data-preset]` and read colour from `--band` / `--band-ink`; switching preset must recolour the whole page.",
+      "Do use 2px ink rules for panel edges and gutters, 1px rule for row dividers.",
+      "Do keep every control at least 44px and body text at least 16px.",
+      "Do reserve highlight amber (#f2b544) for the current state: spoken word, current step, active toggle.",
+      "Do use the running head (tracked caps over a rule) to name a column or page.",
+      "Do keep motion to one hero entrance (`cover-rise`, 700ms, cubic-bezier(0.16, 1, 0.3, 1), from 0.35 opacity) and the pausable untangle illustration; honour reduced motion with a still."
+    ],
+    "donts": [
+      "Don't round corners on anything but the cartouche.",
+      "Don't add shadows, gradients, glass or backdrop blur.",
+      "Don't put a small tracked-caps kicker or eyebrow above a headline.",
+      "Don't use coloured side borders as accents on cards or callouts.",
+      "Don't introduce an accent colour outside the four preset bands and amber.",
+      "Don't split a band from its band-ink (tangerine takes near-black ink, the others take white)."
+    ]
+  }
+}

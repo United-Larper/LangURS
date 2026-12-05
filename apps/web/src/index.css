@@ -1,1 +1,27 @@
 @import "@LangURS/ui/globals.css";
+
+/* Hero entrance: once, on load, from an already-legible start. */
+@keyframes cover-rise {
+  from {
+    opacity: 0.35;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .cover-enter {
+    animation: cover-rise 700ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+  .cover-enter-late {
+    animation: cover-rise 700ms cubic-bezier(0.16, 1, 0.3, 1) 140ms both;
+  }
+  .press:hover {
+    transform: translateY(-1px);
+  }
+  .press:active {
+    transform: translateY(1px);
+  }
+}

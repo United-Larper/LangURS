@@ -4,6 +4,8 @@ import { createTRPCClient, httpBatchLink } from "@trpc/client";
 import { createTRPCContext } from "@trpc/tanstack-react-query";
 import { toast } from "sonner";
 
+import { buildByokHeaders, getOrCreateSessionId } from "@/lib/rewriter-types";
+
 export const { TRPCProvider, useTRPC, useTRPCClient } = createTRPCContext<AppRouter>();
 
 function makeQueryClient() {
@@ -35,10 +37,23 @@ export function getQueryClient() {
 }
 
 export function makeTRPCClient() {
+  const serverUrl = process.env.NEXT_PUBLIC_SERVER_URL ?? "http://localhost:3000";
   return createTRPCClient<AppRouter>({
     links: [
       httpBatchLink({
-        url: `${process.env.NEXT_PUBLIC_SERVER_URL!.replace(/\/$/, "")}/trpc`,
+        url: `${serverUrl.replace(/\/$/, "")}/trpc`,
+        // Backstop so a stalled AI provider can never leave the stepper spinning forever.
+        fetch: (input, init) =>
+          fetch(input, {
+            ...init,
+            signal: init?.signal
+              ? AbortSignal.any([init.signal, AbortSignal.timeout(120_000)])
+              : AbortSignal.timeout(120_000),
+          }),
+        headers: () => ({
+          "x-session-id": getOrCreateSessionId(),
+          ...buildByokHeaders(),
+        }),
       }),
     ],
   });
