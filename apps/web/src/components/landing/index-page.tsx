@@ -104,6 +104,21 @@ function Cover({
             Paste a page or try a sample. LangURS breaks it into short parts, reads it aloud, and
             checks that nothing important was lost.
           </p>
+          <div className="flex flex-col items-center gap-2 sm:flex-row sm:gap-4">
+            <Button
+              render={<Link href="/studio" />}
+              nativeButton={false}
+              variant="outline"
+              size="lg"
+              className="press h-12 border-2 border-ink px-5 text-base"
+            >
+              Open the Studio
+              <ArrowRight data-icon="inline-end" />
+            </Button>
+            <span className="text-base text-ink-soft">
+              Paste text, upload a PDF, or add a photo.
+            </span>
+          </div>
         </div>
 
         <div className="cover-enter-late h-36 w-full max-w-4xl border-y-2 border-ink sm:h-44">
@@ -133,7 +148,10 @@ function Cover({
             />
             <label className="flex flex-col gap-1.5 lg:flex-1">
               <span className="font-display text-xs font-semibold tracking-[0.14em] uppercase">
-                Which page?
+                Which page?{" "}
+                <span className="font-sans font-normal tracking-normal normal-case text-ink-soft">
+                  Paste yours or pick a sample
+                </span>
               </span>
               <select
                 value={source}
@@ -143,6 +161,9 @@ function Cover({
                 }}
                 className="h-12 w-full cursor-pointer border-2 border-ink bg-stock px-3 text-base font-semibold text-ink"
               >
+                <optgroup label="Your own material">
+                  <option value={OWN_PAGE}>Paste my own text…</option>
+                </optgroup>
                 <optgroup label="Sample pages">
                   {SAMPLES.map((s) => (
                     <option key={s.id} value={s.id}>
@@ -150,7 +171,6 @@ function Cover({
                     </option>
                   ))}
                 </optgroup>
-                <option value={OWN_PAGE}>Paste my own page</option>
               </select>
             </label>
             <Button type="submit" size="lg" className="press h-12 lg:flex-none">
