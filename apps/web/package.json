@@ -13,7 +13,7 @@
   "dependencies": {
     "@LangURS/api": "workspace:*",
     "@LangURS/ui": "workspace:*",
-    "@opennextjs/cloudflare": "^1.20.17",
+    "@opennextjs/cloudflare": "^1.20.20",
     "@swc/helpers": "^0.5.24",
     "@tanstack/react-query": "^5.107.1",
     "@trpc/client": "catalog:",

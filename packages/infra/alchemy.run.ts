@@ -38,14 +38,11 @@ export default Alchemy.Stack(
   },
   Effect.gen(function* () {
     const serverWorker = yield* server;
-    const webWorker = yield* Cloudflare.Website.StaticSite("web", {
-      cwd: "../../apps/web",
-      command: "bun run build:cloudflare",
+    const webWorker = yield* Cloudflare.Website.Nextjs("web", {
+      rootDir: "../../apps/web",
       // Rebuild shared workspace dependencies until Alchemy has a workspace-aware default memo.
-      memo: false,
-      outdir: ".open-next/assets",
-      main: "../../apps/web/.open-next/worker.js",
-      bundle: true,
+      memo: { include: ["**/*", "../../packages/ui/src/**"], lockfile: true },
+      openNext: { buildCommand: "bun run build" },
       compatibility: {
         flags: ["nodejs_compat", "global_fetch_strictly_public"],
       },
@@ -54,8 +51,8 @@ export default Alchemy.Stack(
         NEXT_PUBLIC_SERVER_URL: serverWorker.url.as<string>(),
       },
       dev: {
-        command: "bun run dev:bare",
-        url: "http://localhost:3001",
+        mode: "hmr",
+        port: 3001,
       },
     });
 

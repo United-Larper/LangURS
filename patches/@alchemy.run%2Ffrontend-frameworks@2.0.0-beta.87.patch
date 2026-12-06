@@ -1,0 +1,16 @@
+diff --git a/dist/nextjs/runner.mjs b/dist/nextjs/runner.mjs
+index 275df4678d5047937e1cd57d0064bfe7acad4479..89ca7e9ed3bdc17b1f4a9ef8eaebb84dd4d9c591 100644
+--- a/dist/nextjs/runner.mjs
++++ b/dist/nextjs/runner.mjs
+@@ -72,7 +72,10 @@ logger.setLevel(runnerConfig.debug ? "debug" : "info");
+ // Only these two Wrangler fields are read by the OpenNext build pipeline.
+ const wranglerConfig = {
+   compatibility_date: runnerConfig.compatibilityDate,
+-  assets: { run_worker_first: true },
++  // OpenNext >=1.20 rejects run_worker_first unless html_handling is "none".
++  assets: { run_worker_first: true, html_handling: "none" },
++  // OpenNext >=1.20.20 reads durable_objects.bindings unconditionally.
++  durable_objects: { bindings: [] },
+ };
+ const projectOptions = {
+   sourceDir: appDir,
